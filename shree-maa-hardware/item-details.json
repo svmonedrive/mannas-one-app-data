@@ -6,5 +6,13 @@
     "category": "শ্যাম",
     "color_code": "#0d94e7",
     "image": ""
+  },
+  "srmb_pati": {
+    "id": "srmb_pati",
+    "name_en": "SRMB Bar (10'')",
+    "name_bn": "SRMB পতি",
+    "category": "SRMB",
+    "color_code": "#53cf26",
+    "image": ""
   }
 }
