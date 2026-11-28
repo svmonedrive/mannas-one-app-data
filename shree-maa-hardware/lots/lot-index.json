@@ -1,5 +1,16 @@
 [
   {
+    "fileName": "28-Nov-2026",
+    "info": {
+      "giCost": 5,
+      "transportCost": 8,
+      "unloadCost": 8,
+      "gstCost": 4,
+      "additionalCost": 7,
+      "totalCost": 32
+    }
+  },
+  {
     "fileName": "08-Nov-2026",
     "info": {
       "giCost": 1000,
