@@ -14,5 +14,13 @@
     "category": "SRMB",
     "color_code": "#53cf26",
     "image": ""
+  },
+  "item-1": {
+    "id": "item-1",
+    "name_en": "Item-1",
+    "name_bn": "ITEM-1",
+    "category": "",
+    "color_code": "#b43c3c",
+    "image": ""
   }
 }
