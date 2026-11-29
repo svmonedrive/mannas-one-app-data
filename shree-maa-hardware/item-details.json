@@ -22,5 +22,13 @@
     "category": "",
     "color_code": "#b43c3c",
     "image": ""
+  },
+  "item-2": {
+    "id": "item-2",
+    "name_en": "Item-2",
+    "name_bn": "ITEM-2",
+    "category": "",
+    "color_code": "",
+    "image": ""
   }
 }
