@@ -32,7 +32,7 @@
       "quantity": 10000,
       "unit": "kg",
       "price": 85,
-      "giAdded": true
+      "giAdded": false
     },
     {
       "id": "9a69d3f1-6862-4a04-819e-49947f572868",
@@ -40,7 +40,7 @@
       "quantity": 10000,
       "unit": "kg",
       "price": 100,
-      "giAdded": true
+      "giAdded": false
     }
   ]
 }
