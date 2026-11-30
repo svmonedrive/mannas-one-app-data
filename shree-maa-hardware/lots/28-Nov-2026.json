@@ -18,11 +18,28 @@
       "giAdded": true
     },
     {
-      "id": "e67d043d-7727-4930-855e-97ce95fec150",
-      "name": "SRMB Bar (10'')",
-      "quantity": 450,
+      "id": "a40f9992-7f6b-4b06-bbcb-1266ce1117e9",
+      "name": "Shyam Bar (10'')",
+      "quantity": 10000,
       "unit": "kg",
-      "price": 60.5
+      "price": 80,
+      "giAdded": true
+    },
+    {
+      "id": "c2c1d52b-206d-4a15-85e6-c4e9054f2e80",
+      "name": "Item-1",
+      "quantity": 10000,
+      "unit": "kg",
+      "price": 85,
+      "giAdded": true
+    },
+    {
+      "id": "9a69d3f1-6862-4a04-819e-49947f572868",
+      "name": "Item-2",
+      "quantity": 10000,
+      "unit": "kg",
+      "price": 100,
+      "giAdded": true
     }
   ]
 }
