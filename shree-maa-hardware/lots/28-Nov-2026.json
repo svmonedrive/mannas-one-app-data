@@ -13,7 +13,8 @@
       "name": "SRMB Bar (10'')",
       "quantity": 1000,
       "unit": "kg",
-      "price": 80.7
+      "price": 80.7,
+      "giAdded": true
     },
     {
       "id": "e67d043d-7727-4930-855e-97ce95fec150",
