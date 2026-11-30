@@ -7,5 +7,20 @@
     "additionalCost": 0,
     "totalCost": 0
   },
-  "itemList": []
+  "itemList": [
+    {
+      "id": "c806db8f-5058-4f4b-9cd3-2f1d2c7e914a",
+      "name": "SRMB Bar (10'')",
+      "quantity": 1000,
+      "unit": "kg",
+      "price": 80.7
+    },
+    {
+      "id": "e67d043d-7727-4930-855e-97ce95fec150",
+      "name": "SRMB Bar (10'')",
+      "quantity": 450,
+      "unit": "kg",
+      "price": 60.5
+    }
+  ]
 }
