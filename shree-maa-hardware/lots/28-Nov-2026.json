@@ -6,7 +6,8 @@
     "gstCost": 180000,
     "additionalCost": 500,
     "totalCost": 1234900,
-    "totalItemCost": 1000000
+    "totalItemCost": 1000000,
+    "totalItemWeight": 31000
   },
   "itemList": [
     {
