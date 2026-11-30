@@ -1,11 +1,11 @@
 {
   "info": {
     "giCost": 100000,
-    "transportCost": 0,
-    "unloadCost": 0,
+    "transportCost": 110,
+    "unloadCost": 1200,
     "gstCost": 10000,
     "additionalCost": 0,
-    "totalCost": 110000
+    "totalCost": 111310
   },
   "itemList": [
     {
