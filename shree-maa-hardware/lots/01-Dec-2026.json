@@ -1,0 +1,13 @@
+{
+  "info": {
+    "totalItemCost": 100000,
+    "totalItemWeight": 19000,
+    "giCost": 1200,
+    "transportCost": 20000,
+    "unloadCost": 2400,
+    "gstCost": 180000,
+    "additionalCost": 500,
+    "totalCost": 304100
+  },
+  "itemList": []
+}
