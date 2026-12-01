@@ -30,5 +30,13 @@
     "category": "",
     "color_code": "",
     "image": ""
+  },
+  "16_mm_rod_local": {
+    "id": "16_mm_rod_local",
+    "name_en": "16mm Rod (Local)",
+    "name_bn": "16mm Rod (Local)",
+    "category": "",
+    "color_code": "",
+    "image": ""
   }
 }
