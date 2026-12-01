@@ -1,13 +1,134 @@
 {
   "info": {
-    "totalItemCost": 100000,
-    "totalItemWeight": 19000,
-    "giCost": 1200,
-    "transportCost": 20000,
-    "unloadCost": 2400,
-    "gstCost": 180000,
-    "additionalCost": 500,
-    "totalCost": 304100
+    "totalItemCost": 1585728,
+    "totalItemWeight": 21940,
+    "giCost": 0,
+    "transportCost": 17500,
+    "unloadCost": 3300,
+    "gstCost": 0,
+    "additionalCost": 7679,
+    "totalCost": 1614207
   },
-  "itemList": []
+  "itemList": [
+    {
+      "id": "3135d438-0db5-429d-a95f-2560cc310764",
+      "name": "Z Angel (Local)",
+      "quantity": 2180,
+      "unit": "kg",
+      "price": 76.1,
+      "giAdded": false
+    },
+    {
+      "id": "ce000a57-f598-49ed-a89f-ca26b6ff39b6",
+      "name": "12mm Bar (Local)",
+      "quantity": 700,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "0fed4043-597e-48b6-b804-a84c1a4ece65",
+      "name": "40 x 6 Angel (Local)",
+      "quantity": 3090,
+      "unit": "kg",
+      "price": 69.5,
+      "giAdded": false
+    },
+    {
+      "id": "df92651a-21d5-4039-b1e5-4eb296292784",
+      "name": "50 x 6 Angel (Local)",
+      "quantity": 1130,
+      "unit": "kg",
+      "price": 69.5,
+      "giAdded": false
+    },
+    {
+      "id": "875279f6-4712-44c6-b007-110c7f24cae1",
+      "name": "Flat (Local)",
+      "quantity": 2220,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "45f701e9-ce97-44a0-85ab-428e07cf49e8",
+      "name": "25 x 3 Angel (Local)",
+      "quantity": 2570,
+      "unit": "kg",
+      "price": 75.5,
+      "giAdded": false
+    },
+    {
+      "id": "de3aa16d-9214-4dfd-bb2f-82b6a56f49bb",
+      "name": "19 x 3 Angel (Local)",
+      "quantity": 750,
+      "unit": "kg",
+      "price": 77.1,
+      "giAdded": false
+    },
+    {
+      "id": "24500655-14c8-4db7-8e04-482cce6e94fb",
+      "name": "25 x 5 Angel (Local)",
+      "quantity": 1200,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "9f9214d3-3529-4698-9069-209011b74704",
+      "name": "75 x 40 Channel (Local)",
+      "quantity": 670,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "edf790ee-70de-47f8-b778-0ea3e82d9dc6",
+      "name": "16mm Rod (Local)",
+      "quantity": 1150,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "19dea1a7-8987-4e01-aba7-0ca22487f1c6",
+      "name": "16mm Bar (Local)",
+      "quantity": 1000,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "4f1707e8-1589-44e5-b718-352ed32c44b6",
+      "name": "25 x 3 Flat (Local)",
+      "quantity": 900,
+      "unit": "kg",
+      "price": 76,
+      "giAdded": false
+    },
+    {
+      "id": "8d1c4201-f20f-4607-a9f7-4a4261fcae7b",
+      "name": "50 x 6 Flat (Local)",
+      "quantity": 700,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "81b61596-d691-4a9f-b70d-ac10e92bd0bb",
+      "name": "40 x 6 Flat (Local)",
+      "quantity": 350,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "3f19b2e0-0203-40c3-9d51-1982ff1b5e95",
+      "name": "6mm Rod (Local)",
+      "quantity": 1040,
+      "unit": "kg",
+      "price": 76,
+      "giAdded": false
+    }
+  ]
 }
