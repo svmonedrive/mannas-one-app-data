@@ -1,12 +1,4 @@
 {
-  "srmb_pati": {
-    "id": "srmb_pati",
-    "name_en": "SRMB Bar (10'')",
-    "name_bn": "SRMB পতি",
-    "category": "SRMB",
-    "color_code": "#53cf26",
-    "image": ""
-  },
   "item-1": {
     "id": "item-1",
     "name_en": "Item-1",
