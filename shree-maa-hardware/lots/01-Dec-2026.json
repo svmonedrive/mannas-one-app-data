@@ -129,6 +129,22 @@
       "unit": "kg",
       "price": 76,
       "giAdded": false
+    },
+    {
+      "id": "511855d5-ebbb-4e80-8b27-e5964a5f1afe",
+      "name": "38 x 12 Pati (Local)",
+      "quantity": 1790,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false
+    },
+    {
+      "id": "3803e11b-a101-43f7-9b08-11cbf65a1f4b",
+      "name": "30 x 3 Angel (Local)",
+      "quantity": 500,
+      "unit": "kg",
+      "price": 75.5,
+      "giAdded": false
     }
   ]
 }
