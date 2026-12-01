@@ -134,5 +134,13 @@
     "category": "",
     "color_code": "",
     "image": ""
+  },
+  "test": {
+    "id": "test",
+    "name_en": "test",
+    "name_bn": "test",
+    "category": "",
+    "color_code": "",
+    "image": ""
   }
 }
