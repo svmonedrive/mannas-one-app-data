@@ -1,12 +1,4 @@
 {
-  "item-1": {
-    "id": "item-1",
-    "name_en": "Item-1",
-    "name_bn": "ITEM-1",
-    "category": "",
-    "color_code": "#b43c3c",
-    "image": ""
-  },
   "item-2": {
     "id": "item-2",
     "name_en": "Item-2",
