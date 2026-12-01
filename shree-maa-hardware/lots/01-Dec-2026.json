@@ -5,9 +5,9 @@
     "giCost": 0,
     "transportCost": 17500,
     "unloadCost": 3300,
-    "gstCost": 0,
+    "gstCost": 1000,
     "additionalCost": 7679,
-    "totalCost": 1614207
+    "totalCost": 1615207
   },
   "itemList": [
     {
@@ -17,8 +17,8 @@
       "unit": "kg",
       "price": 76.1,
       "giAdded": false,
-      "sellPrice": 78.95,
-      "neutralPrice": 77.4
+      "sellPrice": 78.99,
+      "neutralPrice": 77.45
     },
     {
       "id": "ce000a57-f598-49ed-a89f-ca26b6ff39b6",
@@ -27,8 +27,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "0fed4043-597e-48b6-b804-a84c1a4ece65",
@@ -37,8 +37,8 @@
       "unit": "kg",
       "price": 69.5,
       "giAdded": false,
-      "sellPrice": 72.21,
-      "neutralPrice": 70.8
+      "sellPrice": 72.26,
+      "neutralPrice": 70.84
     },
     {
       "id": "df92651a-21d5-4039-b1e5-4eb296292784",
@@ -47,8 +47,8 @@
       "unit": "kg",
       "price": 69.5,
       "giAdded": false,
-      "sellPrice": 72.21,
-      "neutralPrice": 70.8
+      "sellPrice": 72.26,
+      "neutralPrice": 70.84
     },
     {
       "id": "875279f6-4712-44c6-b007-110c7f24cae1",
@@ -57,8 +57,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "45f701e9-ce97-44a0-85ab-428e07cf49e8",
@@ -67,8 +67,8 @@
       "unit": "kg",
       "price": 75.5,
       "giAdded": false,
-      "sellPrice": 78.33,
-      "neutralPrice": 76.8
+      "sellPrice": 78.38,
+      "neutralPrice": 76.85
     },
     {
       "id": "de3aa16d-9214-4dfd-bb2f-82b6a56f49bb",
@@ -77,8 +77,8 @@
       "unit": "kg",
       "price": 77.1,
       "giAdded": false,
-      "sellPrice": 79.97,
-      "neutralPrice": 78.4
+      "sellPrice": 80.02,
+      "neutralPrice": 78.45
     },
     {
       "id": "24500655-14c8-4db7-8e04-482cce6e94fb",
@@ -87,8 +87,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "9f9214d3-3529-4698-9069-209011b74704",
@@ -97,8 +97,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "edf790ee-70de-47f8-b778-0ea3e82d9dc6",
@@ -107,8 +107,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "19dea1a7-8987-4e01-aba7-0ca22487f1c6",
@@ -117,8 +117,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "4f1707e8-1589-44e5-b718-352ed32c44b6",
@@ -127,8 +127,8 @@
       "unit": "kg",
       "price": 76,
       "giAdded": false,
-      "sellPrice": 78.84,
-      "neutralPrice": 77.3
+      "sellPrice": 78.89,
+      "neutralPrice": 77.35
     },
     {
       "id": "8d1c4201-f20f-4607-a9f7-4a4261fcae7b",
@@ -137,8 +137,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "81b61596-d691-4a9f-b70d-ac10e92bd0bb",
@@ -147,8 +147,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "3f19b2e0-0203-40c3-9d51-1982ff1b5e95",
@@ -157,8 +157,8 @@
       "unit": "kg",
       "price": 76,
       "giAdded": false,
-      "sellPrice": 78.84,
-      "neutralPrice": 77.3
+      "sellPrice": 78.89,
+      "neutralPrice": 77.35
     },
     {
       "id": "511855d5-ebbb-4e80-8b27-e5964a5f1afe",
@@ -167,8 +167,8 @@
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
+      "sellPrice": 73.28,
+      "neutralPrice": 71.84
     },
     {
       "id": "3803e11b-a101-43f7-9b08-11cbf65a1f4b",
@@ -177,8 +177,8 @@
       "unit": "kg",
       "price": 75.5,
       "giAdded": false,
-      "sellPrice": 78.33,
-      "neutralPrice": 76.8
+      "sellPrice": 78.38,
+      "neutralPrice": 76.85
     }
   ]
 }
