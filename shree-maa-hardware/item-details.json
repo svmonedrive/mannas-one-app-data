@@ -118,5 +118,13 @@
     "category": "",
     "color_code": "",
     "image": ""
+  },
+  "flat_local": {
+    "id": "flat_local",
+    "name_en": "Flat (Local)",
+    "name_bn": "Flat (Local)",
+    "category": "",
+    "color_code": "",
+    "image": ""
   }
 }
