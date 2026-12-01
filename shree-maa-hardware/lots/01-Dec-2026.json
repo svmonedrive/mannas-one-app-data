@@ -9,5 +9,22 @@
     "additionalCost": 500,
     "totalCost": 304100
   },
-  "itemList": []
+  "itemList": [
+    {
+      "id": "fbc22f59-d20c-4822-9d6d-31380d2f3e10",
+      "name": "Shyam Bar (10'')",
+      "quantity": 10000,
+      "unit": "kg",
+      "price": 80,
+      "giAdded": true
+    },
+    {
+      "id": "30e74c87-3203-41d8-83f2-926469bb3c77",
+      "name": "Item-1",
+      "quantity": 12000,
+      "unit": "kg",
+      "price": 70,
+      "giAdded": true
+    }
+  ]
 }
