@@ -1,5 +1,5 @@
-{
-  "z_angel_local": {
+[
+  {
     "id": "z_angel_local",
     "name_en": "Z Angel (Local)",
     "name_bn": "Z Angel (Local)",
@@ -7,7 +7,7 @@
     "color_code": "",
     "image": ""
   },
-  "12_mm_bar_local": {
+  {
     "id": "12_mm_bar_local",
     "name_en": "12mm Bar (Local)",
     "name_bn": "12mm Bar (Local)",
@@ -15,7 +15,7 @@
     "color_code": "",
     "image": ""
   },
-  "16_mm_bar_local": {
+  {
     "id": "16_mm_bar_local",
     "name_en": "16mm Bar (Local)",
     "name_bn": "16mm Bar (Local)",
@@ -23,7 +23,7 @@
     "color_code": "",
     "image": ""
   },
-  "6_mm_rod_local": {
+  {
     "id": "6_mm_rod_local",
     "name_en": "6mm Rod (Local)",
     "name_bn": "6mm Rod (Local)",
@@ -31,7 +31,7 @@
     "color_code": "",
     "image": ""
   },
-  "16_mm_rod_local": {
+  {
     "id": "16_mm_rod_local",
     "name_en": "16mm Rod (Local)",
     "name_bn": "16mm Rod (Local)",
@@ -39,7 +39,7 @@
     "color_code": "",
     "image": ""
   },
-  "40_6_angel_local": {
+  {
     "id": "40_6_angel_local",
     "name_en": "40 x 6 Angel (Local)",
     "name_bn": "40 x 6 Angel (Local)",
@@ -47,7 +47,7 @@
     "color_code": "",
     "image": ""
   },
-  "50_6_angel_local": {
+  {
     "id": "50_6_angel_local",
     "name_en": "50 x 6 Angel (Local)",
     "name_bn": "50 x 6 Angel (Local)",
@@ -55,7 +55,7 @@
     "color_code": "",
     "image": ""
   },
-  "25_3_angel_local": {
+  {
     "id": "25_3_angel_local",
     "name_en": "25 x 3 Angel (Local)",
     "name_bn": "25 x 3 Angel (Local)",
@@ -63,7 +63,7 @@
     "color_code": "",
     "image": ""
   },
-  "25_5_angel_local": {
+  {
     "id": "25_5_angel_local",
     "name_en": "25 x 5 Angel (Local)",
     "name_bn": "25 x 5 Angel (Local)",
@@ -71,7 +71,7 @@
     "color_code": "",
     "image": "images/25_5_angel_local.jpg"
   },
-  "19_3_angel_local": {
+  {
     "id": "19_3_angel_local",
     "name_en": "19 x 3 Angel (Local)",
     "name_bn": "19 x 3 Angel (Local)",
@@ -79,7 +79,7 @@
     "color_code": "",
     "image": ""
   },
-  "40_12_pati_local": {
+  {
     "id": "40_12_pati_local",
     "name_en": "40 x 12 Pati (Local)",
     "name_bn": "40 x 12 Pati (Local)",
@@ -87,7 +87,7 @@
     "color_code": "",
     "image": ""
   },
-  "25_3_flat_local": {
+  {
     "id": "25_3_flat_local",
     "name_en": "25 x 3 Flat (Local)",
     "name_bn": "25 x 3 Flat (Local)",
@@ -95,7 +95,7 @@
     "color_code": "",
     "image": ""
   },
-  "50_6_flat_local": {
+  {
     "id": "50_6_flat_local",
     "name_en": "50 x 6 Flat (Local)",
     "name_bn": "50 x 6 Flat (Local)",
@@ -103,7 +103,7 @@
     "color_code": "",
     "image": ""
   },
-  "40_6_flat_local": {
+  {
     "id": "40_6_flat_local",
     "name_en": "40 x 6 Flat (Local)",
     "name_bn": "40 x 6 Flat (Local)",
@@ -111,7 +111,7 @@
     "color_code": "",
     "image": ""
   },
-  "65_6_flat_local": {
+  {
     "id": "65_6_flat_local",
     "name_en": "65 x 6 Flat (Local)",
     "name_bn": "65 x 6 Flat (Local)",
@@ -119,7 +119,7 @@
     "color_code": "",
     "image": ""
   },
-  "flat_local": {
+  {
     "id": "flat_local",
     "name_en": "Flat (Local)",
     "name_bn": "Flat (Local)",
@@ -127,7 +127,7 @@
     "color_code": "",
     "image": ""
   },
-  "75_40_channel_local": {
+  {
     "id": "75_40_channel_local",
     "name_en": "75 x 40 Channel (Local)",
     "name_bn": "75 x 40 Channel (Local)",
@@ -135,7 +135,7 @@
     "color_code": "",
     "image": ""
   },
-  "38_12_pati_local": {
+  {
     "id": "38_12_pati_local",
     "name_en": "38 x 12 Pati (Local)",
     "name_bn": "38 x 12 Pati (Local)",
@@ -143,7 +143,7 @@
     "color_code": "",
     "image": ""
   },
-  "30_3_angel_local": {
+  {
     "id": "30_3_angel_local",
     "name_en": "30 x 3 Angel (Local)",
     "name_bn": "30 x 3 Angel (Local)",
@@ -151,4 +151,4 @@
     "color_code": "",
     "image": ""
   }
-}
+]
