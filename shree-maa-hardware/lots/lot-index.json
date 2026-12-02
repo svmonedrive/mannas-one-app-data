@@ -11,16 +11,5 @@
       "additionalCost": 500,
       "totalCost": 304100
     }
-  },
-  {
-    "fileName": "28-Nov-2026",
-    "info": {
-      "giCost": 0,
-      "transportCost": 0,
-      "unloadCost": 0,
-      "gstCost": 0,
-      "additionalCost": 0,
-      "totalCost": 0
-    }
   }
 ]
