@@ -1,16 +1,16 @@
 {
-  "12_mm_bar_local": {
-    "id": "12_mm_bar_local",
-    "name_en": "12mm Bar (Local)",
-    "name_bn": "12mm Bar (Local)",
-    "tags": [],
-    "color_code": "",
-    "image": ""
-  },
   "z_angel_local": {
     "id": "z_angel_local",
     "name_en": "Z Angel (Local)",
     "name_bn": "Z Angel (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": ""
+  },
+  "12_mm_bar_local": {
+    "id": "12_mm_bar_local",
+    "name_en": "12mm Bar (Local)",
+    "name_bn": "12mm Bar (Local)",
     "tags": [],
     "color_code": "",
     "image": ""
