@@ -1,5 +1,13 @@
 [
   {
+    "id": "z_angel_local",
+    "name_en": "Z Angel (Local)",
+    "name_bn": "Z Angel (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": ""
+  },
+  {
     "id": "12_mm_bar_local",
     "name_en": "12mm Bar (Local)",
     "name_bn": "12mm Bar (Local)",
@@ -19,14 +27,6 @@
     "id": "6_mm_rod_local",
     "name_en": "6mm Rod (Local)",
     "name_bn": "6mm Rod (Local)",
-    "tags": [],
-    "color_code": "",
-    "image": ""
-  },
-  {
-    "id": "z_angel_local",
-    "name_en": "Z Angel (Local)",
-    "name_bn": "Z Angel (Local)",
     "tags": [],
     "color_code": "",
     "image": ""
