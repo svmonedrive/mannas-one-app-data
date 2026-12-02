@@ -9,5 +9,28 @@
     "additionalCost": 10,
     "totalCost": 101450
   },
-  "itemList": []
+  "itemList": [
+    {
+      "id": "4b643834-54d2-452b-8904-3e109800e52f",
+      "itemId": "z_angel_local",
+      "name": "Z Angel (Local)",
+      "quantity": 40,
+      "unit": "kg",
+      "price": 80,
+      "giAdded": true,
+      "sellPrice": 93.87,
+      "neutralPrice": 92.03
+    },
+    {
+      "id": "8a85ae9e-cb5f-4099-9164-5ed8b95ad9d9",
+      "itemId": "12_mm_bar_local",
+      "name": "12mm Bar (Local)",
+      "quantity": 90,
+      "unit": "kg",
+      "price": 70,
+      "giAdded": true,
+      "sellPrice": 82.38,
+      "neutralPrice": 80.77
+    }
+  ]
 }
