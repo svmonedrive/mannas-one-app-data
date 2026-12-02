@@ -12,6 +12,7 @@
   "itemList": [
     {
       "id": "c806db8f-5058-4f4b-9cd3-2f1d2c7e914a",
+      "itemId": "",
       "name": "SRMB Bar (10'')",
       "quantity": 1000,
       "unit": "kg",
@@ -20,6 +21,7 @@
     },
     {
       "id": "a40f9992-7f6b-4b06-bbcb-1266ce1117e9",
+      "itemId": "",
       "name": "Shyam Bar (10'')",
       "quantity": 10000,
       "unit": "kg",
@@ -28,6 +30,7 @@
     },
     {
       "id": "c2c1d52b-206d-4a15-85e6-c4e9054f2e80",
+      "itemId": "",
       "name": "Item-1",
       "quantity": 10000,
       "unit": "kg",
@@ -36,6 +39,7 @@
     },
     {
       "id": "9a69d3f1-6862-4a04-819e-49947f572868",
+      "itemId": "",
       "name": "Item-2",
       "quantity": 10000,
       "unit": "kg",
