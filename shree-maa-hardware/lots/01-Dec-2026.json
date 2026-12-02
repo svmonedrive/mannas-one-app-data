@@ -6,8 +6,9 @@
     "transportCost": 17500,
     "unloadCost": 3300,
     "gstCost": 0,
-    "additionalCost": 7679,
-    "totalCost": 1614207
+    "additionalCost": 0,
+    "totalCost": 1614207,
+    "loadingCost": 7679
   },
   "itemList": [
     {
