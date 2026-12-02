@@ -12,6 +12,7 @@
   "itemList": [
     {
       "id": "3135d438-0db5-429d-a95f-2560cc310764",
+      "itemId": "",
       "name": "Z Angel (Local)",
       "quantity": 2180,
       "unit": "kg",
@@ -22,6 +23,7 @@
     },
     {
       "id": "ce000a57-f598-49ed-a89f-ca26b6ff39b6",
+      "itemId": "",
       "name": "12mm Bar (Local)",
       "quantity": 700,
       "unit": "kg",
@@ -32,6 +34,7 @@
     },
     {
       "id": "0fed4043-597e-48b6-b804-a84c1a4ece65",
+      "itemId": "",
       "name": "40 x 6 Angel (Local)",
       "quantity": 3090,
       "unit": "kg",
@@ -42,6 +45,7 @@
     },
     {
       "id": "df92651a-21d5-4039-b1e5-4eb296292784",
+      "itemId": "",
       "name": "50 x 6 Angel (Local)",
       "quantity": 1130,
       "unit": "kg",
@@ -52,6 +56,7 @@
     },
     {
       "id": "875279f6-4712-44c6-b007-110c7f24cae1",
+      "itemId": "",
       "name": "Flat (Local)",
       "quantity": 2220,
       "unit": "kg",
@@ -62,6 +67,7 @@
     },
     {
       "id": "45f701e9-ce97-44a0-85ab-428e07cf49e8",
+      "itemId": "",
       "name": "25 x 3 Angel (Local)",
       "quantity": 2570,
       "unit": "kg",
@@ -72,6 +78,7 @@
     },
     {
       "id": "de3aa16d-9214-4dfd-bb2f-82b6a56f49bb",
+      "itemId": "",
       "name": "19 x 3 Angel (Local)",
       "quantity": 750,
       "unit": "kg",
@@ -82,6 +89,7 @@
     },
     {
       "id": "24500655-14c8-4db7-8e04-482cce6e94fb",
+      "itemId": "",
       "name": "25 x 5 Angel (Local)",
       "quantity": 1200,
       "unit": "kg",
@@ -92,6 +100,7 @@
     },
     {
       "id": "9f9214d3-3529-4698-9069-209011b74704",
+      "itemId": "",
       "name": "75 x 40 Channel (Local)",
       "quantity": 670,
       "unit": "kg",
@@ -102,6 +111,7 @@
     },
     {
       "id": "edf790ee-70de-47f8-b778-0ea3e82d9dc6",
+      "itemId": "",
       "name": "16mm Rod (Local)",
       "quantity": 1150,
       "unit": "kg",
@@ -112,6 +122,7 @@
     },
     {
       "id": "19dea1a7-8987-4e01-aba7-0ca22487f1c6",
+      "itemId": "",
       "name": "16mm Bar (Local)",
       "quantity": 1000,
       "unit": "kg",
@@ -122,6 +133,7 @@
     },
     {
       "id": "4f1707e8-1589-44e5-b718-352ed32c44b6",
+      "itemId": "",
       "name": "25 x 3 Flat (Local)",
       "quantity": 900,
       "unit": "kg",
@@ -132,6 +144,7 @@
     },
     {
       "id": "8d1c4201-f20f-4607-a9f7-4a4261fcae7b",
+      "itemId": "",
       "name": "50 x 6 Flat (Local)",
       "quantity": 700,
       "unit": "kg",
@@ -142,6 +155,7 @@
     },
     {
       "id": "81b61596-d691-4a9f-b70d-ac10e92bd0bb",
+      "itemId": "",
       "name": "40 x 6 Flat (Local)",
       "quantity": 350,
       "unit": "kg",
@@ -152,6 +166,7 @@
     },
     {
       "id": "3f19b2e0-0203-40c3-9d51-1982ff1b5e95",
+      "itemId": "",
       "name": "6mm Rod (Local)",
       "quantity": 1040,
       "unit": "kg",
@@ -162,6 +177,7 @@
     },
     {
       "id": "511855d5-ebbb-4e80-8b27-e5964a5f1afe",
+      "itemId": "",
       "name": "38 x 12 Pati (Local)",
       "quantity": 1790,
       "unit": "kg",
@@ -172,6 +188,7 @@
     },
     {
       "id": "3803e11b-a101-43f7-9b08-11cbf65a1f4b",
+      "itemId": "",
       "name": "30 x 3 Angel (Local)",
       "quantity": 500,
       "unit": "kg",
