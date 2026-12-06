@@ -47,7 +47,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "40_6_angel_local",
@@ -57,7 +57,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 72.21,
-    "previousPrice": 0
+    "previousPrice": 72.21
   },
   {
     "id": "50_6_angel_local",
@@ -67,7 +67,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 72.21,
-    "previousPrice": 0
+    "previousPrice": 72.21
   },
   {
     "id": "25_3_angel_local",
@@ -77,7 +77,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 78.33,
-    "previousPrice": 0
+    "previousPrice": 78.33
   },
   {
     "id": "25_5_angel_local",
@@ -87,7 +87,7 @@
     "color_code": "",
     "image": "images/25_5_angel_local.jpg",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "19_3_angel_local",
@@ -97,7 +97,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 79.97,
-    "previousPrice": 0
+    "previousPrice": 79.97
   },
   {
     "id": "40_12_pati_local",
@@ -117,7 +117,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 78.84,
-    "previousPrice": 0
+    "previousPrice": 78.84
   },
   {
     "id": "50_6_flat_local",
@@ -127,7 +127,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "40_6_flat_local",
@@ -137,7 +137,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "65_6_flat_local",
@@ -157,7 +157,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "75_40_channel_local",
@@ -167,7 +167,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "38_12_pati_local",
@@ -177,7 +177,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "30_3_angel_local",
@@ -187,6 +187,6 @@
     "color_code": "",
     "image": "",
     "currentPrice": 78.33,
-    "previousPrice": 0
+    "previousPrice": 78.33
   }
 ]
