@@ -6,8 +6,8 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 78.95,
-    "oldPrice": 72.31
+    "newPrice": 0,
+    "oldPrice": 0
   },
   {
     "id": "12_mm_bar_local",
@@ -16,8 +16,8 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
-    "oldPrice": 66.16
+    "newPrice": 0,
+    "oldPrice": 0
   },
   {
     "id": "16_mm_bar_local",
@@ -26,7 +26,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -36,7 +36,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 78.84,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -46,8 +46,8 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
-    "oldPrice": 75.15
+    "newPrice": 0,
+    "oldPrice": 0
   },
   {
     "id": "40_6_angel_local",
@@ -56,7 +56,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 72.21,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -66,8 +66,8 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 72.21,
-    "oldPrice": 65.75
+    "newPrice": 0,
+    "oldPrice": 0
   },
   {
     "id": "25_3_angel_local",
@@ -76,7 +76,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 78.33,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -86,8 +86,8 @@
     "tags": [],
     "color_code": "",
     "image": "images/25_5_angel_local.jpg",
-    "newPrice": 73.23,
-    "oldPrice": 73.67
+    "newPrice": 0,
+    "oldPrice": 0
   },
   {
     "id": "19_3_angel_local",
@@ -96,7 +96,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 79.97,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -116,8 +116,8 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 78.84,
-    "oldPrice": 66.4
+    "newPrice": 0,
+    "oldPrice": 0
   },
   {
     "id": "50_6_flat_local",
@@ -126,8 +126,8 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
-    "oldPrice": 66.81
+    "newPrice": 0,
+    "oldPrice": 0
   },
   {
     "id": "40_6_flat_local",
@@ -136,7 +136,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -156,7 +156,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -166,7 +166,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -176,7 +176,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 73.23,
+    "newPrice": 0,
     "oldPrice": 0
   },
   {
@@ -186,7 +186,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "newPrice": 78.33,
-    "oldPrice": 73.49
+    "newPrice": 0,
+    "oldPrice": 0
   }
 ]
