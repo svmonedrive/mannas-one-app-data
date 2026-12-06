@@ -7,7 +7,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 78.95,
-    "previousPrice": 0
+    "previousPrice": 78.95
   },
   {
     "id": "12_mm_bar_local",
@@ -17,7 +17,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "16_mm_bar_local",
@@ -27,7 +27,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 73.23,
-    "previousPrice": 0
+    "previousPrice": 73.23
   },
   {
     "id": "6_mm_rod_local",
@@ -37,7 +37,7 @@
     "color_code": "",
     "image": "",
     "currentPrice": 78.84,
-    "previousPrice": 0
+    "previousPrice": 78.84
   },
   {
     "id": "16_mm_rod_local",
@@ -46,7 +46,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 73.23,
     "previousPrice": 0
   },
   {
@@ -56,7 +56,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 72.21,
     "previousPrice": 0
   },
   {
@@ -66,7 +66,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 72.21,
     "previousPrice": 0
   },
   {
@@ -76,7 +76,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 78.33,
     "previousPrice": 0
   },
   {
@@ -86,7 +86,7 @@
     "tags": [],
     "color_code": "",
     "image": "images/25_5_angel_local.jpg",
-    "currentPrice": 0,
+    "currentPrice": 73.23,
     "previousPrice": 0
   },
   {
@@ -96,7 +96,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 79.97,
     "previousPrice": 0
   },
   {
@@ -116,7 +116,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 78.84,
     "previousPrice": 0
   },
   {
@@ -126,7 +126,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 73.23,
     "previousPrice": 0
   },
   {
@@ -136,7 +136,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 73.23,
     "previousPrice": 0
   },
   {
@@ -156,7 +156,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 73.23,
     "previousPrice": 0
   },
   {
@@ -166,7 +166,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 73.23,
     "previousPrice": 0
   },
   {
@@ -176,7 +176,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 73.23,
     "previousPrice": 0
   },
   {
@@ -186,7 +186,7 @@
     "tags": [],
     "color_code": "",
     "image": "",
-    "currentPrice": 0,
+    "currentPrice": 78.33,
     "previousPrice": 0
   }
 ]
