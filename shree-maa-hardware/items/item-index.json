@@ -104,8 +104,8 @@
     "image": "images/25_5_angel_local.jpg",
     "newPrice": 73.23,
     "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
+    "retailPrice": 80,
+    "wholesalePrice": 74
   },
   {
     "id": "19_3_angel_local",
