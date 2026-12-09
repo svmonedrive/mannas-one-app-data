@@ -298,5 +298,17 @@
     "oldPrice": 0,
     "retailPrice": 0,
     "wholesalePrice": 0
+  },
+  {
+    "id": "35_5_angel_local",
+    "name_en": "35 X 5 Angel (Local)",
+    "name_bn": "35 X 5 Angel (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
