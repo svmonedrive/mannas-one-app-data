@@ -262,5 +262,17 @@
     "oldPrice": 0,
     "retailPrice": 0,
     "wholesalePrice": 0
+  },
+  {
+    "id": "10_mm_rod_local",
+    "name_en": "10mm Rod (Local)",
+    "name_bn": "10mm Rod (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": "images/10_mm_rod_local.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
