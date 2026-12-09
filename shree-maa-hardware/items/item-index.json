@@ -132,6 +132,18 @@
     "wholesalePrice": 73
   },
   {
+    "id": "65_6_angel_local",
+    "name_en": "65 x 6 Angel (Local)",
+    "name_bn": "65 x 6 Angel (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
     "id": "25_3_angel_local",
     "name_en": "25 x 3 Angel (Local)",
     "name_bn": "25 x 3 এংগেল (লোকাল)",
@@ -282,18 +294,6 @@
     "tags": [],
     "color_code": "#5286ff",
     "image": "images/z_angel_shyam.jpg",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
-  },
-  {
-    "id": "65_6_angel_local",
-    "name_en": "65 x 6 Angel (Local)",
-    "name_bn": "65 x 6 Angel (Local)",
-    "tags": [],
-    "color_code": "",
-    "image": "",
     "newPrice": 0,
     "oldPrice": 0,
     "retailPrice": 0,
