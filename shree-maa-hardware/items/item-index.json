@@ -312,6 +312,18 @@
     "wholesalePrice": 0
   },
   {
+    "id": "38_12_flat_local",
+    "name_en": "38 X 12 Flat (Local)",
+    "name_bn": "38 X 12 পাতি (লোকাল)",
+    "tags": [],
+    "color_code": "#f394ff",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
     "id": "38_12_pati_local",
     "name_en": "38 X 12 Flat (Local)",
     "name_bn": "38 X 12 পাতি (লোকাল)",
@@ -414,17 +426,5 @@
     "oldPrice": 0,
     "retailPrice": 80,
     "wholesalePrice": 74
-  },
-  {
-    "id": "38_12_flat_local",
-    "name_en": "38 X 12 Flat (Local)",
-    "name_bn": "38 X 12 পাতি (লোকাল)",
-    "tags": [],
-    "color_code": "#f394ff",
-    "image": "",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
   }
 ]
