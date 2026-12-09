@@ -404,5 +404,17 @@
     "oldPrice": 0,
     "retailPrice": 80,
     "wholesalePrice": 74
+  },
+  {
+    "id": "19_3_flat_local",
+    "name_en": "19 X 3 Flat (Local)",
+    "name_bn": "19 X 3 পাতি (লোকাল)",
+    "tags": [],
+    "color_code": "",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
