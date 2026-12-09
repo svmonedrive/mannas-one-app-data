@@ -360,5 +360,17 @@
     "oldPrice": 0,
     "retailPrice": 0,
     "wholesalePrice": 0
+  },
+  {
+    "id": "12_F_channel_shyam",
+    "name_en": "12 Feet Channel (Shyam)",
+    "name_bn": "12 ফুট চ্যানেল (শ্যাম)",
+    "tags": [],
+    "color_code": "#5286ff",
+    "image": "images/12_F_channel_shyam.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
