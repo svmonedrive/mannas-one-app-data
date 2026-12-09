@@ -1,5 +1,29 @@
 [
   {
+    "id": "10_mm_bar_shyam",
+    "name_en": "10mm Bar (Shyam)",
+    "name_bn": "10mm বার (শ্যাম)",
+    "tags": [],
+    "color_code": "#5286ff",
+    "image": "images/10_mm_bar_shyam.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
+    "id": "12_mm_bar_shyam",
+    "name_en": "12mm Bar (Shyam)",
+    "name_bn": "12mm বার (শ্যাম)",
+    "tags": [],
+    "color_code": "#5286ff",
+    "image": "images/12_mm_bar_shyam.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
     "id": "10_mm_bar_local",
     "name_en": "10mm Bar (Local)",
     "name_bn": "10mm বার (লোকাল)",
@@ -94,6 +118,18 @@
     "oldPrice": 0,
     "retailPrice": 85,
     "wholesalePrice": 74.5
+  },
+  {
+    "id": "z_angel_shyam",
+    "name_en": "Z Angel (Shyam)",
+    "name_bn": "Z এংগেল (শ্যাম)",
+    "tags": [],
+    "color_code": "#5286ff",
+    "image": "images/z_angel_shyam.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   },
   {
     "id": "z_angel_local",
@@ -314,42 +350,6 @@
     "oldPrice": 0,
     "retailPrice": 85,
     "wholesalePrice": 73.5
-  },
-  {
-    "id": "z_angel_shyam",
-    "name_en": "Z Angel (Shyam)",
-    "name_bn": "Z এংগেল (শ্যাম)",
-    "tags": [],
-    "color_code": "#5286ff",
-    "image": "images/z_angel_shyam.jpg",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
-  },
-  {
-    "id": "10_mm_bar_shyam",
-    "name_en": "10mm Bar (Shyam)",
-    "name_bn": "10mm বার (শ্যাম)",
-    "tags": [],
-    "color_code": "#5286ff",
-    "image": "images/10_mm_bar_shyam.jpg",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
-  },
-  {
-    "id": "12_mm_bar_shyam",
-    "name_en": "12mm Bar (Shyam)",
-    "name_bn": "12mm বার (শ্যাম)",
-    "tags": [],
-    "color_code": "#5286ff",
-    "image": "images/12_mm_bar_shyam.jpg",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
   },
   {
     "id": "18.5_5.5_flat_shyam",
