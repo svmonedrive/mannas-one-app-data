@@ -346,5 +346,19 @@
     "oldPrice": 0,
     "retailPrice": 0,
     "wholesalePrice": 0
+  },
+  {
+    "id": "18.5_5.5_flat_shyam",
+    "name_en": "18.5 X 5.5 Flat (Shyam)",
+    "name_bn": "18.5 X 5.5 পাতি (শ্যাম)",
+    "tags": [
+      "শ্যামের পাতি"
+    ],
+    "color_code": "#5286ff",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
