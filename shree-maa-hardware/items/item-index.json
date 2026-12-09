@@ -250,5 +250,17 @@
     "oldPrice": 0,
     "retailPrice": 0,
     "wholesalePrice": 0
+  },
+  {
+    "id": "20_mm_bar_local",
+    "name_en": "20mm Bar (Local)",
+    "name_bn": "20mm Bar (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": "images/20_mm_bar_local.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
