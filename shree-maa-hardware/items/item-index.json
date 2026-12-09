@@ -430,5 +430,19 @@
     "oldPrice": 0,
     "retailPrice": 80,
     "wholesalePrice": 74
+  },
+  {
+    "id": "25_5_flat_local",
+    "name_en": "25 X 5 Flat (Local)",
+    "name_bn": "25 X 5 পাতি (লোকাল)",
+    "tags": [
+      "1″ মোটা"
+    ],
+    "color_code": "#680075",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
