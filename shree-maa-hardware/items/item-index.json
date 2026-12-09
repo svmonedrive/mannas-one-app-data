@@ -346,9 +346,9 @@
     "wholesalePrice": 0
   },
   {
-    "id": "50_6_flat_local",
-    "name_en": "50 X 6 Flat (Local)",
-    "name_bn": "50 X 6 Flat (লোকাল)",
+    "id": "40_6_flat_local",
+    "name_en": "40 X 6 Flat (Local)",
+    "name_bn": "40 X 6 Flat (লোকাল)",
     "tags": [],
     "color_code": "#680075",
     "image": "",
@@ -358,9 +358,9 @@
     "wholesalePrice": 75
   },
   {
-    "id": "40_6_flat_local",
-    "name_en": "40 X 6 Flat (Local)",
-    "name_bn": "40 X 6 Flat (লোকাল)",
+    "id": "50_6_flat_local",
+    "name_en": "50 X 6 Flat (Local)",
+    "name_bn": "50 X 6 Flat (লোকাল)",
     "tags": [],
     "color_code": "#680075",
     "image": "",
