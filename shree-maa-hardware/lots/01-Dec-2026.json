@@ -166,17 +166,6 @@
       "neutralPrice": 77.3
     },
     {
-      "itemId": "38_12_pati_local",
-      "name": "38 X 12 Flat (Local)",
-      "quantity": 1790,
-      "unit": "kg",
-      "price": 70.5,
-      "giAdded": false,
-      "gstAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
-    },
-    {
       "itemId": "30_3_angel_local",
       "name": "30 X 3 Angel (Local)",
       "quantity": 500,
@@ -191,6 +180,17 @@
       "itemId": "18.5_5.5_flat_local",
       "name": "18.5 X 5.5 Flat (Local)",
       "quantity": 2220,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false,
+      "gstAdded": false,
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
+    },
+    {
+      "itemId": "38_12_flat_local",
+      "name": "38 X 12 Flat (Local)",
+      "quantity": 1790,
       "unit": "kg",
       "price": 70.5,
       "giAdded": false,
