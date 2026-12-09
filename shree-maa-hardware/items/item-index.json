@@ -60,6 +60,18 @@
     "wholesalePrice": 80
   },
   {
+    "id": "10_mm_rod_local",
+    "name_en": "10mm Rod (Local)",
+    "name_bn": "10mm Rod (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": "images/10_mm_rod_local.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
     "id": "16_mm_rod_local",
     "name_en": "16mm Rod (Local)",
     "name_bn": "16mm Rod (লোকাল)",
@@ -258,18 +270,6 @@
     "tags": [],
     "color_code": "#5286ff",
     "image": "images/z_angel_shyam.jpg",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
-  },
-  {
-    "id": "10_mm_rod_local",
-    "name_en": "10mm Rod (Local)",
-    "name_bn": "10mm Rod (Local)",
-    "tags": [],
-    "color_code": "",
-    "image": "images/10_mm_rod_local.jpg",
     "newPrice": 0,
     "oldPrice": 0,
     "retailPrice": 0,
