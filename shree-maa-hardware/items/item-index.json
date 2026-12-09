@@ -144,18 +144,6 @@
     "wholesalePrice": 0
   },
   {
-    "id": "25_3_angel_local",
-    "name_en": "25 x 3 Angel (Local)",
-    "name_bn": "25 x 3 এংগেল (লোকাল)",
-    "tags": [],
-    "color_code": "#c200db",
-    "image": "",
-    "newPrice": 78.33,
-    "oldPrice": 0,
-    "retailPrice": 90,
-    "wholesalePrice": 79
-  },
-  {
     "id": "25_5_angel_local",
     "name_en": "25 x 5 Angel (Local)",
     "name_bn": "25 x 5 এংগেল (লোকাল)",
@@ -166,6 +154,18 @@
     "oldPrice": 0,
     "retailPrice": 80,
     "wholesalePrice": 74
+  },
+  {
+    "id": "25_3_angel_local",
+    "name_en": "25 x 3 Angel (Local)",
+    "name_bn": "25 x 3 এংগেল (লোকাল)",
+    "tags": [],
+    "color_code": "#c200db",
+    "image": "",
+    "newPrice": 78.33,
+    "oldPrice": 0,
+    "retailPrice": 90,
+    "wholesalePrice": 79
   },
   {
     "id": "19_3_angel_local",
