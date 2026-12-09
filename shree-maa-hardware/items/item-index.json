@@ -322,5 +322,17 @@
     "oldPrice": 0,
     "retailPrice": 0,
     "wholesalePrice": 0
+  },
+  {
+    "id": "10_mm_bar_shyam",
+    "name_en": "10mm Bar (Shyam)",
+    "name_bn": "10mm বার (শ্যাম)",
+    "tags": [],
+    "color_code": "#5286ff",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
