@@ -444,5 +444,17 @@
     "oldPrice": 0,
     "retailPrice": 80,
     "wholesalePrice": 74
+  },
+  {
+    "id": "35_5_flat_local",
+    "name_en": "35 X 5 Flat (Local)",
+    "name_bn": "35 X 5 পাতি (লোকাল)",
+    "tags": [],
+    "color_code": "#680075",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
