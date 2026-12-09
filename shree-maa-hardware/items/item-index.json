@@ -338,6 +338,20 @@
     "wholesalePrice": 0
   },
   {
+    "id": "18.5_5.5_flat_local",
+    "name_en": "18.5 X 5.5 Flat (Local)",
+    "name_bn": "18.5 X 5.5 পাতি (লোকাল)",
+    "tags": [
+      "লোকাল পাতি"
+    ],
+    "color_code": "#f394ff",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
     "id": "flat_local",
     "name_en": "Flat (Local)",
     "name_bn": "Flat (লোকাল)",
@@ -412,19 +426,5 @@
     "oldPrice": 0,
     "retailPrice": 80,
     "wholesalePrice": 74
-  },
-  {
-    "id": "18.5_5.5_flat_local",
-    "name_en": "18.5 X 5.5 Flat (Local)",
-    "name_bn": "18.5 X 5.5 পাতি (লোকাল)",
-    "tags": [
-      "লোকাল পাতি"
-    ],
-    "color_code": "#f394ff",
-    "image": "",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
   }
 ]
