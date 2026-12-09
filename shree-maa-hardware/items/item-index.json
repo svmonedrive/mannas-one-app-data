@@ -274,5 +274,17 @@
     "oldPrice": 0,
     "retailPrice": 0,
     "wholesalePrice": 0
+  },
+  {
+    "id": "12_mm_rod_local",
+    "name_en": "12mm Rod (Local)",
+    "name_bn": "12mm Rod (Local)",
+    "tags": [],
+    "color_code": "#e629ff",
+    "image": "images/12_mm_rod_local.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
   }
 ]
