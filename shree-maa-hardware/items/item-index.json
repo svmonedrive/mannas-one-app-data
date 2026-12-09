@@ -324,18 +324,6 @@
     "wholesalePrice": 73.5
   },
   {
-    "id": "38_12_pati_local",
-    "name_en": "38 X 12 Flat (Local)",
-    "name_bn": "38 X 12 পাতি (লোকাল)",
-    "tags": [],
-    "color_code": "#f394ff",
-    "image": "",
-    "newPrice": 73.23,
-    "oldPrice": 0,
-    "retailPrice": 85,
-    "wholesalePrice": 73.5
-  },
-  {
     "id": "18.5_5.5_flat_shyam",
     "name_en": "18.5 X 5.5 Flat (Shyam)",
     "name_bn": "18.5 X 5.5 পাতি (শ্যাম)",
