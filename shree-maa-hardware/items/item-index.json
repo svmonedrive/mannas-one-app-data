@@ -204,6 +204,18 @@
     "wholesalePrice": 78.5
   },
   {
+    "id": "38_3_angel_local",
+    "name_en": "38 X 3 Angel (Local)",
+    "name_bn": "38 X 3 Angel (Local)",
+    "tags": [],
+    "color_code": "",
+    "image": "",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
     "id": "40_12_pati_local",
     "name_en": "40 X 12 Pati (Local)",
     "name_bn": "40 X 12 Pati (লোকাল)",
@@ -306,18 +318,6 @@
     "tags": [],
     "color_code": "#5286ff",
     "image": "images/z_angel_shyam.jpg",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
-  },
-  {
-    "id": "38_3_angel_local",
-    "name_en": "38 X 3 Angel (Local)",
-    "name_bn": "38 X 3 Angel (Local)",
-    "tags": [],
-    "color_code": "",
-    "image": "",
     "newPrice": 0,
     "oldPrice": 0,
     "retailPrice": 0,
