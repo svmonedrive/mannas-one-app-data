@@ -35,7 +35,7 @@
     },
     {
       "itemId": "40_6_angel_local",
-      "name": "40 x 6 Angel (Local)",
+      "name": "40 X 6 Angel (Local)",
       "quantity": 3090,
       "unit": "kg",
       "price": 69.5,
@@ -46,7 +46,7 @@
     },
     {
       "itemId": "50_6_angel_local",
-      "name": "50 x 6 Angel (Local)",
+      "name": "50 X 6 Angel (Local)",
       "quantity": 1130,
       "unit": "kg",
       "price": 69.5,
@@ -56,19 +56,8 @@
       "neutralPrice": 70.8
     },
     {
-      "itemId": "flat_local",
-      "name": "Flat (Local)",
-      "quantity": 2220,
-      "unit": "kg",
-      "price": 70.5,
-      "giAdded": false,
-      "gstAdded": false,
-      "sellPrice": 73.23,
-      "neutralPrice": 71.8
-    },
-    {
       "itemId": "25_3_angel_local",
-      "name": "25 x 3 Angel (Local)",
+      "name": "25 X 3 Angel (Local)",
       "quantity": 2570,
       "unit": "kg",
       "price": 75.5,
@@ -79,7 +68,7 @@
     },
     {
       "itemId": "19_3_angel_local",
-      "name": "19 x 3 Angel (Local)",
+      "name": "19 X 3 Angel (Local)",
       "quantity": 750,
       "unit": "kg",
       "price": 77.1,
@@ -90,7 +79,7 @@
     },
     {
       "itemId": "25_5_angel_local",
-      "name": "25 x 5 Angel (Local)",
+      "name": "25 X 5 Angel (Local)",
       "quantity": 1200,
       "unit": "kg",
       "price": 70.5,
@@ -101,7 +90,7 @@
     },
     {
       "itemId": "75_40_channel_local",
-      "name": "75 x 40 Channel (Local)",
+      "name": "75 X 40 Channel (Local)",
       "quantity": 670,
       "unit": "kg",
       "price": 70.5,
@@ -134,7 +123,7 @@
     },
     {
       "itemId": "25_3_flat_local",
-      "name": "25 x 3 Flat (Local)",
+      "name": "25 X 3 Flat (Local)",
       "quantity": 900,
       "unit": "kg",
       "price": 76,
@@ -145,7 +134,7 @@
     },
     {
       "itemId": "50_6_flat_local",
-      "name": "50 x 6 Flat (Local)",
+      "name": "50 X 6 Flat (Local)",
       "quantity": 700,
       "unit": "kg",
       "price": 70.5,
@@ -156,7 +145,7 @@
     },
     {
       "itemId": "40_6_flat_local",
-      "name": "40 x 6 Flat (Local)",
+      "name": "40 X 6 Flat (Local)",
       "quantity": 350,
       "unit": "kg",
       "price": 70.5,
@@ -178,7 +167,7 @@
     },
     {
       "itemId": "38_12_pati_local",
-      "name": "38 x 12 Pati (Local)",
+      "name": "38 X 12 Flat (Local)",
       "quantity": 1790,
       "unit": "kg",
       "price": 70.5,
@@ -189,7 +178,7 @@
     },
     {
       "itemId": "30_3_angel_local",
-      "name": "30 x 3 Angel (Local)",
+      "name": "30 X 3 Angel (Local)",
       "quantity": 500,
       "unit": "kg",
       "price": 75.5,
@@ -197,6 +186,17 @@
       "gstAdded": false,
       "sellPrice": 78.33,
       "neutralPrice": 76.8
+    },
+    {
+      "itemId": "18.5_5.5_flat_local",
+      "name": "18.5 X 5.5 Flat (Local)",
+      "quantity": 2220,
+      "unit": "kg",
+      "price": 70.5,
+      "giAdded": false,
+      "gstAdded": false,
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     }
   ]
 }
