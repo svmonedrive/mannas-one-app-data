@@ -349,7 +349,9 @@
     "id": "40_6_flat_local",
     "name_en": "40 X 6 Flat (Local)",
     "name_bn": "40 X 6 Flat (লোকাল)",
-    "tags": [],
+    "tags": [
+      "1.5″"
+    ],
     "color_code": "#680075",
     "image": "",
     "newPrice": 73.23,
