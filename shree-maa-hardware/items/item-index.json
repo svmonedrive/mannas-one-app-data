@@ -290,8 +290,12 @@
   {
     "id": "75_40_channel_local",
     "name_en": "75 X 40 Channel (Local)",
-    "name_bn": "75 X 40 Channel (লোকাল)",
-    "tags": [],
+    "name_bn": "75 X 40 চ্যানেল (লোকাল)",
+    "tags": [
+      "3 X 1.5 Channel",
+      "Local Channel",
+      "লোকাল চ্যানেল"
+    ],
     "color_code": "#f394ff",
     "image": "",
     "newPrice": 73.23,
