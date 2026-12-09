@@ -252,18 +252,6 @@
     "wholesalePrice": 0
   },
   {
-    "id": "40_12_pati_local",
-    "name_en": "40 X 12 Pati (Local)",
-    "name_bn": "40 X 12 Pati (লোকাল)",
-    "tags": [],
-    "color_code": "#f394ff",
-    "image": "",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
-  },
-  {
     "id": "25_3_flat_local",
     "name_en": "25 X 3 Flat (Local)",
     "name_bn": "25 X 3 Flat (লোকাল)",
