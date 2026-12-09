@@ -252,6 +252,34 @@
     "wholesalePrice": 0
   },
   {
+    "id": "18.5_5.5_flat_shyam",
+    "name_en": "18.5 X 5.5 Flat (Shyam)",
+    "name_bn": "18.5 X 5.5 পাতি (শ্যাম)",
+    "tags": [
+      "শ্যামের পাতি"
+    ],
+    "color_code": "#5286ff",
+    "image": "images/18.5_5.5_flat_shyam.jpg",
+    "newPrice": 0,
+    "oldPrice": 0,
+    "retailPrice": 0,
+    "wholesalePrice": 0
+  },
+  {
+    "id": "18.5_5.5_flat_local",
+    "name_en": "18.5 X 5.5 Flat (Local)",
+    "name_bn": "18.5 X 5.5 পাতি (লোকাল)",
+    "tags": [
+      "লোকাল পাতি"
+    ],
+    "color_code": "#680075",
+    "image": "",
+    "newPrice": 73.23,
+    "oldPrice": 0,
+    "retailPrice": 80,
+    "wholesalePrice": 74
+  },
+  {
     "id": "25_3_flat_local",
     "name_en": "25 X 3 Flat (Local)",
     "name_bn": "25 X 3 Flat (লোকাল)",
@@ -310,34 +338,6 @@
     "oldPrice": 0,
     "retailPrice": 85,
     "wholesalePrice": 73.5
-  },
-  {
-    "id": "18.5_5.5_flat_shyam",
-    "name_en": "18.5 X 5.5 Flat (Shyam)",
-    "name_bn": "18.5 X 5.5 পাতি (শ্যাম)",
-    "tags": [
-      "শ্যামের পাতি"
-    ],
-    "color_code": "#5286ff",
-    "image": "images/18.5_5.5_flat_shyam.jpg",
-    "newPrice": 0,
-    "oldPrice": 0,
-    "retailPrice": 0,
-    "wholesalePrice": 0
-  },
-  {
-    "id": "18.5_5.5_flat_local",
-    "name_en": "18.5 X 5.5 Flat (Local)",
-    "name_bn": "18.5 X 5.5 পাতি (লোকাল)",
-    "tags": [
-      "লোকাল পাতি"
-    ],
-    "color_code": "#680075",
-    "image": "",
-    "newPrice": 73.23,
-    "oldPrice": 0,
-    "retailPrice": 80,
-    "wholesalePrice": 74
   },
   {
     "id": "12_F_channel_shyam",
