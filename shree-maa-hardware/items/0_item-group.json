@@ -9,5 +9,14 @@
       "16_mm_bar_local",
       "20_mm_bar_local"
     ]
+  },
+  {
+    "groupName": "শ্যাম ও লোকাল রড",
+    "group": [
+      "6_mm_rod_local",
+      "10_mm_rod_local",
+      "12_mm_rod_local",
+      "16_mm_rod_local"
+    ]
   }
 ]
