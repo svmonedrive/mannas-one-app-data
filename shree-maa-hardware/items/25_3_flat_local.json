@@ -1,8 +1,10 @@
 {
   "id": "25_3_flat_local",
-  "name_en": "25 x 3 Flat (Local)",
-  "name_bn": "25 x 3 Flat (Local)",
-  "tags": [],
-  "color_code": "",
+  "name_en": "25 X 3 Flat (Local)",
+  "name_bn": "25 X 3 Flat (লোকাল)",
+  "tags": [
+    "1″ পাতলা"
+  ],
+  "color_code": "#680075",
   "image": ""
 }

@@ -1,8 +1,8 @@
 {
   "id": "z_angel_local",
   "name_en": "Z Angel (Local)",
-  "name_bn": "Z Angel (Local)",
+  "name_bn": "Z এংগেল (লোকাল)",
   "tags": [],
-  "color_code": "",
-  "image": ""
+  "color_code": "#c200db",
+  "image": "images/z_angel_local.jpg"
 }
