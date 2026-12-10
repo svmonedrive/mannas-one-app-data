@@ -18,5 +18,21 @@
       "12_mm_rod_local",
       "16_mm_rod_local"
     ]
+  },
+  {
+    "groupName": "শ্যাম ও লোকাল এংগেল",
+    "group": [
+      "z_angel_shyam",
+      "z_angel_local",
+      "40_6_angel_local",
+      "50_6_angel_local",
+      "65_6_angel_local",
+      "25_5_angel_local",
+      "35_5_angel_local",
+      "19_3_angel_local",
+      "25_3_angel_local",
+      "30_3_angel_local",
+      "38_3_angel_local"
+    ]
   }
 ]
