@@ -1,6 +1,7 @@
 [
   {
     "groupName": "লোকাল রড",
+    "rowCount": 0,
     "group": [
       "6_mm_rod_local",
       "10_mm_rod_local",
@@ -10,6 +11,7 @@
   },
   {
     "groupName": "শ্যাম ও লোকাল বার",
+    "rowCount": 0,
     "group": [
       "10_mm_bar_shyam",
       "12_mm_bar_shyam",
@@ -21,6 +23,7 @@
   },
   {
     "groupName": "শ্যাম ও লোকাল চ্যানেল",
+    "rowCount": 0,
     "group": [
       "12_F_channel_shyam",
       "13_F_channel_shyam",
@@ -31,6 +34,7 @@
   },
   {
     "groupName": "শ্যাম ও লোকাল এংগেল",
+    "rowCount": 0,
     "group": [
       "z_angel_shyam",
       "z_angel_local",
@@ -47,6 +51,7 @@
   },
   {
     "groupName": "শ্যাম ও লোকাল পাতি",
+    "rowCount": 0,
     "group": [
       "18.5_5.5_flat_shyam",
       "18.5_5.5_flat_local",
