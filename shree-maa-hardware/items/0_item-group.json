@@ -34,5 +34,15 @@
       "30_3_angel_local",
       "38_3_angel_local"
     ]
+  },
+  {
+    "groupName": "শ্যাম ও লোকাল চ্যানেল",
+    "group": [
+      "12_F_channel_shyam",
+      "13_F_channel_shyam",
+      "14_F_channel_shyam",
+      "15_F_channel_shyam",
+      "75_40_channel_local"
+    ]
   }
 ]
