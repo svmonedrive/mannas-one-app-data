@@ -44,5 +44,22 @@
       "15_F_channel_shyam",
       "75_40_channel_local"
     ]
+  },
+  {
+    "groupName": "শ্যাম ও লোকাল পাতি",
+    "group": [
+      "18.5_5.5_flat_shyam",
+      "18.5_5.5_flat_local",
+      "19_3_flat_local",
+      "30_3_flat_local",
+      "25_5_flat_local",
+      "35_5_flat_local",
+      "40_6_flat_local",
+      "50_6_flat_local",
+      "65_6_flat_local",
+      "25_12_flat_local",
+      "38_12_flat_local",
+      "40_12_flat_local"
+    ]
   }
 ]
