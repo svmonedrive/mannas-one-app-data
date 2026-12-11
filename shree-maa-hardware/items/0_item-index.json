@@ -1,11 +1,11 @@
 [
   {
-    "id": "10_mm_bar_shyam",
-    "name_en": "10mm Bar (Shyam)",
-    "name_bn": "10mm বার (শ্যাম)",
+    "id": "12_mm_bar_shyam",
+    "name_en": "12mm Bar (Shyam)",
+    "name_bn": "12mm বার (শ্যাম)",
     "tags": [],
     "color_code": "#5286ff",
-    "image": "images/10_mm_bar_shyam.jpg",
+    "image": "images/12_mm_bar_shyam.jpg",
     "unit": "",
     "newPrice": 0,
     "oldPrice": 0,
@@ -13,12 +13,12 @@
     "wholesalePrice": 0
   },
   {
-    "id": "12_mm_bar_shyam",
-    "name_en": "12mm Bar (Shyam)",
-    "name_bn": "12mm বার (শ্যাম)",
+    "id": "10_mm_bar_shyam",
+    "name_en": "10mm Bar (Shyam)",
+    "name_bn": "10mm বার (শ্যাম)",
     "tags": [],
     "color_code": "#5286ff",
-    "image": "images/12_mm_bar_shyam.jpg",
+    "image": "images/10_mm_bar_shyam.jpg",
     "unit": "",
     "newPrice": 0,
     "oldPrice": 0,
