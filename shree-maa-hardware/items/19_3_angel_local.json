@@ -1,4 +1,13 @@
 {
   "id": "19_3_angel_local",
-  "timeline": []
+  "timeline": [
+    {
+      "buyDate": "01-Dec-2026",
+      "amount": 750,
+      "neutralPrice": 78.4,
+      "sellPrice": 79.97,
+      "oldStockAmount": "",
+      "sellStory": []
+    }
+  ]
 }
