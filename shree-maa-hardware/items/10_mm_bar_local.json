@@ -1,45 +1,4 @@
 {
   "id": "10_mm_bar_local",
-  "timeline": [
-    {
-      "buyDate": "20-Nov-2025",
-      "amount": 3000,
-      "neutralPrice": 66.47,
-      "sellPrice": 67.8,
-      "oldStockAmount": "x+120Kgs",
-      "sellStory": []
-    },
-    {
-      "buyDate": "15-Feb-2026",
-      "amount": 2500,
-      "neutralPrice": 67.94,
-      "sellPrice": 69.3,
-      "oldStockAmount": "x+40Kgs",
-      "sellStory": []
-    },
-    {
-      "buyDate": "03-May-2026",
-      "amount": 4000,
-      "neutralPrice": 70.2,
-      "sellPrice": 71.6,
-      "oldStockAmount": "210Kgs",
-      "sellStory": []
-    },
-    {
-      "buyDate": "18-Aug-2026",
-      "amount": 3500,
-      "neutralPrice": 69.36,
-      "sellPrice": 70.75,
-      "oldStockAmount": "x+85Kgs",
-      "sellStory": []
-    },
-    {
-      "buyDate": "25-Nov-2026",
-      "amount": 3000,
-      "neutralPrice": 72.35,
-      "sellPrice": 73.8,
-      "oldStockAmount": "x+35Kgs",
-      "sellStory": []
-    }
-  ]
+  "timeline": []
 }
