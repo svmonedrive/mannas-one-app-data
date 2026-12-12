@@ -1,4 +1,13 @@
 {
   "id": "z_angel_local",
-  "timeline": []
+  "timeline": [
+    {
+      "buyDate": "01-Dec-2026",
+      "amount": 2180,
+      "price": 76.1,
+      "sellPrice": 78.95,
+      "oldStockAmount": "",
+      "sellStory": []
+    }
+  ]
 }
