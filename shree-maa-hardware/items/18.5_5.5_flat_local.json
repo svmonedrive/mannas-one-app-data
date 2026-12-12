@@ -1,4 +1,13 @@
 {
   "id": "18.5_5.5_flat_local",
-  "timeline": []
+  "timeline": [
+    {
+      "buyDate": "01-Dec-2026",
+      "amount": 2220,
+      "neutralPrice": 71.8,
+      "sellPrice": 73.23,
+      "oldStockAmount": "",
+      "sellStory": []
+    }
+  ]
 }
