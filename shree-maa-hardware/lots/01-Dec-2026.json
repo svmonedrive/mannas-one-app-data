@@ -6,8 +6,8 @@
     "transportCost": 17500,
     "unloadCost": 3300,
     "gstCost": 0,
-    "additionalCost": 900,
-    "totalCost": 1615107,
+    "additionalCost": 0,
+    "totalCost": 1614207,
     "loadingCost": 7679
   },
   "itemList": [
@@ -19,8 +19,8 @@
       "price": 76.1,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 78.99,
-      "neutralPrice": 77.44
+      "sellPrice": 78.95,
+      "neutralPrice": 77.4
     },
     {
       "itemId": "12_mm_bar_local",
@@ -30,8 +30,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "40_6_angel_local",
@@ -41,8 +41,8 @@
       "price": 69.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 72.26,
-      "neutralPrice": 70.84
+      "sellPrice": 72.21,
+      "neutralPrice": 70.8
     },
     {
       "itemId": "50_6_angel_local",
@@ -52,8 +52,8 @@
       "price": 69.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 72.26,
-      "neutralPrice": 70.84
+      "sellPrice": 72.21,
+      "neutralPrice": 70.8
     },
     {
       "itemId": "25_3_angel_local",
@@ -63,8 +63,8 @@
       "price": 75.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 78.38,
-      "neutralPrice": 76.84
+      "sellPrice": 78.33,
+      "neutralPrice": 76.8
     },
     {
       "itemId": "19_3_angel_local",
@@ -74,8 +74,8 @@
       "price": 77.1,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 80.01,
-      "neutralPrice": 78.44
+      "sellPrice": 79.97,
+      "neutralPrice": 78.4
     },
     {
       "itemId": "25_5_angel_local",
@@ -85,8 +85,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "75_40_channel_local",
@@ -96,8 +96,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "16_mm_rod_local",
@@ -107,8 +107,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "16_mm_bar_local",
@@ -118,8 +118,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "25_3_flat_local",
@@ -129,8 +129,8 @@
       "price": 76,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 78.89,
-      "neutralPrice": 77.34
+      "sellPrice": 78.84,
+      "neutralPrice": 77.3
     },
     {
       "itemId": "50_6_flat_local",
@@ -140,8 +140,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "40_6_flat_local",
@@ -151,8 +151,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "6_mm_rod_local",
@@ -162,8 +162,8 @@
       "price": 76,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 78.89,
-      "neutralPrice": 77.34
+      "sellPrice": 78.84,
+      "neutralPrice": 77.3
     },
     {
       "itemId": "30_3_angel_local",
@@ -173,8 +173,8 @@
       "price": 75.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 78.38,
-      "neutralPrice": 76.84
+      "sellPrice": 78.33,
+      "neutralPrice": 76.8
     },
     {
       "itemId": "18.5_5.5_flat_local",
@@ -184,8 +184,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     },
     {
       "itemId": "38_12_flat_local",
@@ -195,8 +195,8 @@
       "price": 70.5,
       "giAdded": false,
       "gstAdded": false,
-      "sellPrice": 73.28,
-      "neutralPrice": 71.84
+      "sellPrice": 73.23,
+      "neutralPrice": 71.8
     }
   ]
 }
